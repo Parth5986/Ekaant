@@ -1,0 +1,38 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Silencing the City | Live Map</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Silencing the City</h1>
+        <p>Real-Time Crowdsourced Acoustic Intelligence</p>
+    </header>
+
+    <main class="app-container">
+        <section class="panel controls">
+            <h2>Sensing Unit</h2>
+            <div id="status">Ready to Calibrate</div>
+            <div id="meter">00<small>dB</small></div>
+            <button id="captureBtn" onclick="startSensing()">Capture Sound Wave</button>
+        </section>
+
+        <section class="panel map-panel">
+            <h2>Visualizing the Soundscape</h2>
+            <div id="map"></div> <div class="legend">
+                <span style="color:#2ecc71">● Quiet</span>
+                <span style="color:#f1c40f">● Moderate</span>
+                <span style="color:#e74c3c">● Excessive</span>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
